@@ -1,0 +1,137 @@
+/* Reset básico para garantir consistência entre navegadores */
+* {
+    margin: 0;
+        padding: 0;
+            box-sizing: border-box;
+                font-family: Arial, sans-serif;
+                }
+
+                body {
+                    background-color: #f4f4f9; /* Fundo claro */
+                        color: #333;
+                            line-height: 1.6;
+                            }
+
+                            /* Estilização do Cabeçalho */
+                            .cabecalho {
+                                background-color: #0077b6; /* Azul de água */
+                                    color: white;
+                                        padding: 20px 40px;
+                                            display: flex;
+                                                justify-content: space-between;
+                                                    align-items: center;
+                                                        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                                                        }
+
+                                                        .cabecalho h1 {
+                                                            font-size: 1.8em;
+                                                            }
+
+                                                            .cabecalho nav ul {
+                                                                list-style: none;
+                                                                    display: flex;
+                                                                    }
+
+                                                                    .cabecalho nav ul li {
+                                                                        margin-left: 20px;
+                                                                        }
+
+                                                                        .cabecalho nav ul li a {
+                                                                            color: white;
+                                                                                text-decoration: none;
+                                                                                    font-weight: bold;
+                                                                                        transition: color 0.3s;
+                                                                                        }
+
+                                                                                        .cabecalho nav ul li a:hover {
+                                                                                            color: #ffd166; /* Amarelo/Dourado */
+                                                                                            }
+
+                                                                                            /* Estilização Principal */
+                                                                                            .container {
+                                                                                                max-width: 1200px;
+                                                                                                    margin: 40px auto;
+                                                                                                        padding: 0 20px;
+                                                                                                        }
+
+                                                                                                        #produtos h2 {
+                                                                                                            text-align: center;
+                                                                                                                margin-bottom: 30px;
+                                                                                                                    color: #0077b6;
+                                                                                                                    }
+
+                                                                                                                    .lista-produtos {
+                                                                                                                        display: flex;
+                                                                                                                            gap: 20px; /* Espaço entre os produtos */
+                                                                                                                                flex-wrap: wrap; /* Para quebrar a linha em telas menores */
+                                                                                                                                    justify-content: center;
+                                                                                                                                    }
+
+                                                                                                                                    /* Estilização de um Produto Individual */
+                                                                                                                                    .produto {
+                                                                                                                                        background-color: white;
+                                                                                                                                            padding: 15px;
+                                                                                                                                                border: 1px solid #ddd;
+                                                                                                                                                    border-radius: 8px;
+                                                                                                                                                        width: 300px; /* Largura fixa para demonstração */
+                                                                                                                                                            text-align: center;
+                                                                                                                                                                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+                                                                                                                                                                    transition: transform 0.3s;
+                                                                                                                                                                    }
+
+                                                                                                                                                                    .produto:hover {
+                                                                                                                                                                        transform: translateY(-5px); /* Efeito de "levantar" ao passar o mouse */
+                                                                                                                                                                        }
+
+                                                                                                                                                                        .produto img {
+                                                                                                                                                                            width: 100%;
+                                                                                                                                                                                height: auto;
+                                                                                                                                                                                    border-radius: 4px;
+                                                                                                                                                                                        margin-bottom: 15px;
+                                                                                                                                                                                        }
+
+                                                                                                                                                                                        .produto h3 {
+                                                                                                                                                                                            font-size: 1.4em;
+                                                                                                                                                                                                margin-bottom: 10px;
+                                                                                                                                                                                                    color: #0077b6;
+                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                    .preco {
+                                                                                                                                                                                                        font-size: 1.2em;
+                                                                                                                                                                                                            color: #06d6a0; /* Verde de destaque */
+                                                                                                                                                                                                                font-weight: bold;
+                                                                                                                                                                                                                    margin-bottom: 10px;
+                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                    .descricao {
+                                                                                                                                                                                                                        font-size: 0.9em;
+                                                                                                                                                                                                                            color: #666;
+                                                                                                                                                                                                                                margin-bottom: 15px;
+                                                                                                                                                                                                                                    height: 3em; /* Altura fixa para alinhar os botões */
+                                                                                                                                                                                                                                        overflow: hidden;
+                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                        .produto button {
+                                                                                                                                                                                                                                            background-color: #ff6b6b; /* Vermelho/Laranja de Ação */
+                                                                                                                                                                                                                                                color: white;
+                                                                                                                                                                                                                                                    border: none;
+                                                                                                                                                                                                                                                        padding: 10px 20px;
+                                                                                                                                                                                                                                                            border-radius: 5px;
+                                                                                                                                                                                                                                                                cursor: pointer;
+                                                                                                                                                                                                                                                                    font-weight: bold;
+                                                                                                                                                                                                                                                                        transition: background-color 0.3s;
+                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                        .produto button:hover {
+                                                                                                                                                                                                                                                                            background-color: #e63946;
+                                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                                            /* Rodapé */
+                                                                                                                                                                                                                                                                            .rodape {
+                                                                                                                                                                                                                                                                                background-color: #333;
+                                                                                                                                                                                                                                                                                    color: white;
+                                                                                                                                                                                                                                                                                        text-align: center;
+                                                                                                                                                                                                                                                                                            padding: 20px;
+                                                                                                                                                                                                                                                                                                margin-top: 40px;
+                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                                
